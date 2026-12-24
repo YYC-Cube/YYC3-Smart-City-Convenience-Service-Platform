@@ -1,4 +1,23 @@
+<p align="center">
+  <img src="public/yyc3-family.png" alt="YYC³ Family" width="100%" />
+</p>
+
 # 🏠 智慧生活管家 - "小语"多维智能服务平台
+<!-- yyc3:standard-badges -->
+<p align="center">
+  <a href="https://github.com/YYC-Cube/YYC3-Smart-City-Convenience-Service-Platform/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/YYC-Cube/YYC3-Smart-City-Convenience-Service-Platform/ci.yml?branch=main&style=flat-square&label=CI" alt="CI"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-Smart-City-Convenience-Service-Platform/actions/workflows/deploy-pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/YYC-Cube/YYC3-Smart-City-Convenience-Service-Platform/deploy-pages.yml?branch=main&style=flat-square&label=Pages" alt="Pages"></a>
+  <a href="https://smart-life.yyc3.top"><img src="https://img.shields.io/badge/site-smart-life.yyc3.top-00d4ff?style=flat-square&logo=githubpages&logoColor=white" alt="Live Site"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-Smart-City-Convenience-Service-Platform"><img src="https://img.shields.io/github/last-commit/YYC-Cube/YYC3-Smart-City-Convenience-Service-Platform?style=flat-square" alt="Last Commit"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-Smart-City-Convenience-Service-Platform"><img src="https://img.shields.io/github/languages/top/YYC-Cube/YYC3-Smart-City-Convenience-Service-Platform?style=flat-square" alt="Top Language"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-Smart-City-Convenience-Service-Platform"><img src="https://img.shields.io/github/repo-size/YYC-Cube/YYC3-Smart-City-Convenience-Service-Platform?style=flat-square" alt="Repo Size"></a>
+  <a href="package.json"><img src="https://img.shields.io/badge/version-v0.1.0-blue?style=flat-square" alt="Version"></a>
+  <img src="https://img.shields.io/badge/React%2018-61DAFB?style=flat-square&logo=react&logoColor=white" alt="React 18">
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/contributions-welcome-orange?style=flat-square" alt="Contributing"></a>
+  <a href="CODE_OF_CONDUCT.md"><img src="https://img.shields.io/badge/code_of_conduct-v2.1-red?style=flat-square" alt="Code of Conduct"></a>
+  <a href="SECURITY.md"><img src="https://img.shields.io/badge/security-policy-blueviolet?style=flat-square" alt="Security"></a>
+</p>
+
 
 [![Next.js](https://img.shields.io/badge/Next.js-15.0-black?style=flat-square&logo=next.js)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
@@ -229,6 +248,40 @@ smart-life-assistant/
 - `测试`: 测试相关
 - `构建`: 构建系统或依赖更新
 
+<!-- yyc3:architecture -->
+## 🧭 图标可视化架构
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│  🧭 场景入口层      app/ · 首页 / 社区 / 便民 / 养老 / 出行        │
+├──────────────────────────────────────────────────────────────┤
+│  🤖 智能助手层      “小语” 对话 · 情感交互 · 本地模型集成          │
+├──────────────────────────────────────────────────────────────┤
+│  📊 业务组件层      SmartDashboard · DataVisualization           │
+│                    ModernServiceZones · SmartRecommendations    │
+├──────────────────────────────────────────────────────────────┤
+│  🛠️ 交付与部署层    Next.js 15 · Tailwind · CI build · Pages      │
+└──────────────────────────────────────────────────────────────┘
+```
+
+- **场景**：智慧社区、便民服务、养老关怀、智慧出行。
+- **组件**：`components/` 下仪表盘、可视化、推荐与服务区组件。
+- **交互**：React 18 + framer-motion 动效。
+
+
+<!-- yyc3:dev-docs -->
+## 📚 开发文档
+
+| 文档 | 说明 |
+| --- | --- |
+| [00-项目现状审核报告](docs/yyc3-top-20261224/00-项目现状审核报告.md) | 基线、文档/CI/安全现状审核 |
+| [01-任务规划与节点目标](docs/yyc3-top-20261224/01-任务规划与节点目标.md) | 目标、节点与验收标准 |
+| [02-执行日志与进度跟踪](docs/yyc3-top-20261224/02-执行日志与进度跟踪.md) | 实施记录与验证证据 |
+| [03-总结文档与状态同步](docs/yyc3-top-20261224/03-总结文档与状态同步.md) | 交付总结、残留与交接 |
+
+社区规范：[贡献指南](CONTRIBUTING.md) · [行为准则](CODE_OF_CONDUCT.md) · [安全政策](SECURITY.md) · [许可证](LICENSE)
+
+
 ## 📄 许可证
 
 本项目采用 MIT 许可证 - 查看 [LICENSE](LICENSE) 文件了解详情。
@@ -257,3 +310,10 @@ smart-life-assistant/
 Made with ❤️ by YanYu Team
 
 </div>
+
+---
+
+> ***YanYuCloudCube***
+> *言启象限 | 语枢未来*
+> *Words Initiate Quadrants, Language Serves as Core for Future*
+> *万象归元于云枢 | 深栈智启新纪元*
